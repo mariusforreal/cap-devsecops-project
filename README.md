@@ -2192,7 +2192,7 @@ http://<your-server-ip>:3001
 📢 Automate **Build Status Alerts** with Slack Integration in Jenkins!
 
 ### ✅ **Follow this Guide:**
-📌 [Step-by-Step Slack Notification Setup in Jenkins](https://www.youtube.com/watch?v=9ZUy3oHNgh8&t=789s)
+📌 [Step-by-Step Slack Notification Setup in Jenkins](https://www.youtube.com/watch?v=9ZUy3oHNgh8&t=789s) Video credit Mr Cloud
 
 ---
 
